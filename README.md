@@ -1,6 +1,6 @@
 # Data professional survey | Power BI business intelligence
 
-I built this Power BI report to explore what data professionals said about the tools they use, the skills they rely on and the challenges they face at work.
+This Power BI report explores which tools and skills data professionals use and what challenges respondents report at work.
 
 ## Open the report
 [Survey Insights of Data Professionals.pbix](Survey%20Insights%20of%20Data%20Professionals.pbix)
@@ -14,7 +14,7 @@ Open the PBIX in Power BI Desktop to explore the visuals and filters.
 - How representative are the survey responses?
 
 ## Ideas for a follow-up
-I drafted [a separate report specification](docs/report-specification.md) for a follow-up version with clearer KPIs, denominators and guidance on how to interpret each page.
+A [separate report specification](docs/report-specification.md) outlines clearer KPIs, denominator definitions and guidance for a follow-up version.
 
 ## Interpretation and governance
 Survey results describe respondents, not necessarily the wider workforce. Check missingness, sample sizes, question wording, multi-select responses and potential selection bias. Avoid publishing small sensitive subgroups. Do not interpret associations as causal effects.
